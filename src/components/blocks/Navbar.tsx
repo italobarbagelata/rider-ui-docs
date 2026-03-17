@@ -1,6 +1,6 @@
 'use client';
 
-import { forwardRef, useState, type HTMLAttributes } from 'react';
+import { forwardRef, useState, type HTMLAttributes, type ReactNode } from 'react';
 import { cn } from '@rider-ui/rider-ui';
 
 // ============================================
@@ -8,10 +8,10 @@ import { cn } from '@rider-ui/rider-ui';
 // ============================================
 
 export interface NavbarProps extends HTMLAttributes<HTMLElement> {
-  logo?: JSX.Element;
-  center?: JSX.Element;
-  actions?: JSX.Element;
-  mobileMenu?: JSX.Element;
+  logo?: ReactNode;
+  center?: ReactNode;
+  actions?: ReactNode;
+  mobileMenu?: ReactNode;
   variant?: 'default' | 'transparent' | 'filled' | 'blur';
   size?: 'sm' | 'md' | 'lg';
   sticky?: boolean;
@@ -191,7 +191,7 @@ NavbarLink.displayName = 'NavbarLink';
 
 export interface NavbarBrandProps extends HTMLAttributes<HTMLAnchorElement> {
   href?: string;
-  icon?: JSX.Element;
+  icon?: ReactNode;
 }
 
 export const NavbarBrand = forwardRef<HTMLAnchorElement, NavbarBrandProps>(

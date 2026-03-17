@@ -1,6 +1,6 @@
 'use client';
 
-import { forwardRef, type HTMLAttributes } from 'react';
+import { forwardRef, type HTMLAttributes, type ReactNode } from 'react';
 import { cn } from '@rider-ui/rider-ui';
 
 // ============================================
@@ -11,7 +11,7 @@ export interface StepperStep {
   id: string;
   label: string;
   description?: string;
-  icon?: JSX.Element;
+  icon?: ReactNode;
 }
 
 export interface StepperProps extends HTMLAttributes<HTMLDivElement> {

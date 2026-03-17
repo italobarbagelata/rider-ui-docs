@@ -1,6 +1,6 @@
 'use client';
 
-import { forwardRef, type InputHTMLAttributes, type HTMLAttributes } from 'react';
+import { forwardRef, type InputHTMLAttributes, type HTMLAttributes, type ReactNode } from 'react';
 import { cn } from '@rider-ui/rider-ui';
 
 // ============================================
@@ -12,7 +12,7 @@ export interface TimeInputProps extends Omit<InputHTMLAttributes<HTMLInputElemen
   format?: '12h' | '24h';
   minuteStep?: number;
   invalid?: boolean;
-  icon?: JSX.Element;
+  icon?: ReactNode;
   showIcon?: boolean;
 }
 

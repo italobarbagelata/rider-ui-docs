@@ -1,6 +1,6 @@
 'use client';
 
-import { forwardRef, useState, type FormHTMLAttributes } from 'react';
+import { forwardRef, useState, type FormHTMLAttributes, type ReactNode } from 'react';
 import {
   cn,
   Button,
@@ -32,7 +32,7 @@ export interface LoginFormProps extends Omit<FormHTMLAttributes<HTMLFormElement>
   /**
    * Logo element
    */
-  logo?: JSX.Element;
+  logo?: ReactNode;
   /**
    * Social login buttons
    */
@@ -63,7 +63,7 @@ export interface LoginFormProps extends Omit<FormHTMLAttributes<HTMLFormElement>
   /**
    * Custom footer content
    */
-  footer?: JSX.Element;
+  footer?: ReactNode;
 }
 
 /**

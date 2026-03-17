@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTheme, Button, Switch } from '@rider-ui/rider-ui';
 import { useThemeConfig, type LayoutType, type ColorTheme } from '@/contexts/ThemeContext';
@@ -27,7 +27,7 @@ const colorThemes: { name: string; value: ColorTheme; color: string }[] = [
 const LayoutIcon = ({ type, active }: { type: LayoutType; active: boolean }) => {
   const baseClass = `w-full h-full ${active ? 'text-primary' : 'text-muted-foreground'}`;
 
-  const layouts: Record<LayoutType, JSX.Element> = {
+  const layouts: Record<LayoutType, ReactNode> = {
     collapsible: (
       <svg viewBox="0 0 100 70" className={baseClass}>
         <rect x="2" y="2" width="20" height="66" rx="2" fill="currentColor" opacity="0.3" />

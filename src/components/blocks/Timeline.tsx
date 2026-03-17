@@ -42,7 +42,7 @@ Timeline.displayName = 'Timeline';
 // ============================================
 
 export interface TimelineItemProps extends HTMLAttributes<HTMLDivElement> {
-  media?: JSX.Element;
+  media?: ReactNode;
   isLast?: boolean;
   label?: ReactNode;
   children: ReactNode;

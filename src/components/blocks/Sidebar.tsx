@@ -5,6 +5,7 @@ import {
   createContext,
   useContext,
   type HTMLAttributes,
+  type ReactNode,
 } from 'react';
 import { cn } from '@rider-ui/rider-ui';
 
@@ -33,18 +34,18 @@ export interface SidebarSection {
 export interface SidebarItemConfig {
   id: string;
   label: string;
-  icon?: JSX.Element;
+  icon?: ReactNode;
   href?: string;
   onClick?: () => void;
-  badge?: JSX.Element;
+  badge?: ReactNode;
   disabled?: boolean;
 }
 
 export interface SidebarProps extends HTMLAttributes<HTMLDivElement> {
   sections?: SidebarSection[];
   activeItem?: string;
-  header?: JSX.Element;
-  footer?: JSX.Element;
+  header?: ReactNode;
+  footer?: ReactNode;
   collapsed?: boolean;
 }
 

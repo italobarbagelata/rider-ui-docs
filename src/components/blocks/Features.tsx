@@ -1,6 +1,6 @@
 'use client';
 
-import { forwardRef, type HTMLAttributes } from 'react';
+import { forwardRef, type HTMLAttributes, type ReactNode } from 'react';
 import { cn, Container, Card } from '@rider-ui/rider-ui';
 
 // ============================================
@@ -8,7 +8,7 @@ import { cn, Container, Card } from '@rider-ui/rider-ui';
 // ============================================
 
 export interface Feature {
-  icon?: JSX.Element;
+  icon?: ReactNode;
   title: string;
   description: string;
 }
