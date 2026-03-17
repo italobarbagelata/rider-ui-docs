@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+
   // Transpile the linked package
   transpilePackages: ['@rider-ui/react'],
 
