@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Rider UI Docs - Global Styles
+ *
+ * Las variables CSS de rider-ui vienen de '@rider-ui/react/styles.css'
+ * (importado en layout.tsx). Este archivo agrega estilos de documentación.
+ */
+
+@layer base {
+  :root {
+    /* Variables adicionales para documentación */
+    --docs-sidebar-width: 280px;
+    --docs-header-height: 64px;
+  }
+
+  /* ========================================
+     Color Themes are now in @rider-ui/react
+     See: rider-ui/src/styles/globals.css
+
+     Available themes:
+     - purple (default)
+     - blue
+     - green
+     - orange
+     - rose
+     - teal
+     - amber
+     - indigo
+
+     Usage: <html data-color-theme="blue">
+     ======================================== */
+
+  /* ========================================
+     Base Styles para Documentación
+     ======================================== */
+
+  /* Heading styles */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+    color: hsl(var(--rider-foreground));
+  }
+
+  h1 { @apply text-4xl; }
+  h2 { @apply text-3xl; }
+  h3 { @apply text-2xl; }
+  h4 { @apply text-xl; }
+  h5 { @apply text-lg; }
+  h6 { @apply text-base; }
+}
+
+@layer components {
+  /* ========================================
+     Estilos específicos de Documentación
+     ======================================== */
+
+  /* Demo card description - código inline */
+  .demo-card-description code {
+    @apply px-1.5 py-0.5 rounded text-sm font-mono;
+    background-color: hsl(var(--rider-muted));
+    color: hsl(var(--rider-primary));
+  }
+
+  /* Button feedback animation para demos */
+  .button-press-feedback {
+    @apply transition-transform active:scale-95;
+  }
+
+  /* Sidebar de navegación */
+  .docs-sidebar {
+    width: var(--docs-sidebar-width);
+  }
+
+  /* Header fijo */
+  .docs-header {
+    height: var(--docs-header-height);
+  }
+}
+
+@layer utilities {
+  /* ========================================
+     Utilidades de Documentación
+     ======================================== */
+
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
